@@ -19,5 +19,5 @@
 - Дев-прокси Vite для обхода CORS
 
 ## Запуск
-npm install
-npm run dev
+ npm install
+ npm run dev
